@@ -1,0 +1,38 @@
+﻿,Line #,Name,Description,Designator,Revision ID,Revision State,Revision Status,Quantity,Manufacturer 1,Manufacturer Part Number 1,Manufacturer Lifecycle 1,Supplier 1,Supplier Part Number 1,Supplier Unit Price 1,Supplier Subtotal 1
+,,Antenna,,ANT1,,Not managed,,1,,,,,,,
+,,"100nF, 16V",16V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,"C1, C7, C11, C15, C17, C18, C20, C23, C25, C26, C27, C28, C29, C30, C31, C32, C34, C39, C42, C43, C44, C45, C49",,Not managed,,23,,,,,,,
+,,"10uF, 6.3V",6.3V 10uF X5R 卤20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,"C2, C6, C8, C10, C12, C14, C16, C24, C33, C46",,Not managed,,10,,,,,,,
+,,"4.7uF, 6.3V",6.3V 4.7uF X5R 卤20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,"C3, C19, C47",,Not managed,,3,,,,,,,
+,,"47uF, 6.3V",Multilayer Ceramic Capacitors MLCC - SMD/SMT 47uF 6.3V X5R +/-20% 0805 Gen Purp,"C5, C9, C13",,Not managed,,3,,,,,,,
+,,"10nF, 50V",50V 10nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C21,,Not managed,,1,,,,,,,
+,,"470nF, 10V",10V 470nF X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C22,,Not managed,,1,,,,,,,
+,,"4pF, 50V",0402 4 pF 50 V ±0.25 pF Tolerance C0G SMT Multilayer Ceramic Capacitor,"C35, C37",,Not managed,,2,,,,,,,
+,,"33pF, 50V",0402 50 V 33 pF ±5% C0G Surface Mount Mulilayer Ceramic Chip Capacitor,"C36, C38",,Not managed,,2,,,,,,,
+,,"2.2uF, 4V",0402 2.2 uF 4 V ±20% Tolerance X5R SMT Multilayer Ceramic Capacitor,"C40, C41, C48",,Not managed,,3,,,,,,,
+,,Ferrite 600R@100Mhz,Ferrite Beads Multi-Layer 600Ohm 25% 100MHz 500mA 380mOhm DCR 0603 Automotive Paper T/R,"FR1, FR2, FR3, FR4, FR5",,Not managed,,5,,,,,,,
+,,LT1763,"500 mA, Low Noise, LDO Micropower Regulator, 1.8 to 20 V Vin, Adjustable Vout, 8-pin SOIC (S8-8), -55 to 125 degC","IC1, IC3, IC4",,Not managed,,3,,,,Newark,57M6069,,
+,,USB_ESD,,IC2,,Not managed,,1,,,,Digi-Key,,,
+,,NEO-7M,NEO-M8 Series 1.575GHz -167dBm BeiDou Galileo GLONASS GNSS GPS Concurrent Module,IC5,,Not managed,,1,,,,,,,
+,,L3G4200D,MEMS motion sensor: three-axis digital output gyroscope,IC6,,Not managed,,1,,,,,,,
+,,MPU-9255,"The MPU-9255 is a 3-axis gyroscope, 3-axis accelerometer, and 3-axis digital compass designed specifically for Automatic Activity Recognition library (AAR™) in a 3 x 3 mm package",IC7,,Not managed,,1,,,,,,,
+,,AS4C64M16D2-25BCN,,IC8,,Not managed,,1,,,,Digi-Key,,,
+,,Header 2x1 pin,"2pin 2.54mm 1 Breakaway, Header, Push-Pull 4A 380nm 5.08mm*2.4892mm",J1,,Not managed,,1,,,,Digi-Key,,,
+,,USB Micro Type B,"USB - micro B USB 2.0 Receptacle Connector 5 Position Surface Mount, Right Angle, Horizontal",J2,,Not managed,,1,Amphenol Communications Solutions,10118193-0001LF,Volume Production,DigiKey,609-4616-2-ND,0.27059,324.70499
+,,ANT,"RF COAX CONN, MCX JACK, 50 OHM; Available until stocks are exhausted Alternative available",J3,,Not managed,,1,,,,,,,
+,,Programmer,"Pin Header, Board-to-Board, 2.54 mm, 1 Rows, 6 Contacts, Through Hole, FCI BergStik II 68000",J4,,Not managed,,1,Sullins,GRPB061VWVN-RC,Volume Production,DigiKey,S9014E-06-ND,0.39124,0.39124
+,,"27nH, 600mA",Inductor RF Chip Wirewound 0.027uH 2% 250MHz 35Q-Factor Ceramic 0.6A 0.22Ohm DCR 0603 T/R,L1,,Not managed,,1,,,,,,,
+,,0R,"GENERAL PURPOSE CHIP RESISTOR Metal Glaze/thick Film, 0.0625W, 0ohm, Surface Mount, 0402","R1, R2, R3, R4, R6, R7, R13, R16, R24, R25, R33",,Not managed,,11,,,,,,,
+,,"22R, 5%",62.5mW Thick Film Resistors 50V ±100ppm/℃ ±5% 22Ω 0402 Chip Resistor - Surface Mount ROHS,"R5, R8",,Not managed,,2,,,,,,,
+,,"4.75k, 1%",Res Thick Film 0402 4.75K Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R,R9,,Not managed,,1,,,,,,,
+,,"1M, 1%",Res Thick Film 0402 1M Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R Automotive AEC-Q200,R10,,Not managed,,1,,,,,,,
+,,10k. 1%,Res Thick Film 0402 10K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R Automotive AEC-Q200,"R11, R14, R17, R20, R21, R23, R26, R27, R28, R29, R30, R31, R32, R34",,Not managed,,14,,,,,,,
+,,"1k, 1%",Res Thick Film 0402 1K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R,"R12, R22",,Not managed,,2,,,,,,,
+,,"5.9k, 1%",Res Thick Film 0402 5.9K Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R,"R15, R18",,Not managed,,2,,,,,,,
+,,"10R, 1%",Res Thick Film 0402 10 Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R,R19,,Not managed,,1,,,,,,,
+,,"100R, 1%",Res Thick Film 0402 100 Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R,R35,,Not managed,,1,,,,,,,
+,,Button,Switch Tactile N.O. SPST Round Button Solder Tab 12VDC 200000Cycles 1.5N SMD Emboss T/R,SB1,,Not managed,,1,,,,,,,
+,,STM32F427VIT6,"ARM Cortex-M4 32-bit MCU+FPU, 210 DMIPS, 2048 kB Flash, 256 kB Internal RAM, 82 I/Os, 100-pin LQFP, -40 to 85 degC, Tray",U1,,Not managed,,1,STMicroelectronics,STM32F427VIT6,Volume Production,DigiKey,497-14049-ND,16.12788,16.12788
+,,LED_green,Light Emitting Diode/LED 0603 super bright Yellow green 568nm 12mcd paste,"VD1, VD2",,Not managed,,2,,,,,,,
+,,8MHz,"Seam Seal Crystal Ceramic, 8.000Mhz, 18Pf, 20Ppm-20+70C, 50Ppm-20+70C Rohs Compliant: Yes",XT2,,Not managed,,1,TXC,7M-27.120MEEQ-T,Volume Production,DigiKey,887-1329-1-ND,1.05418,1.05418
+,,"3.9nF, 16V","Cap, 0.0039Uf, 16V, Mlcc, 0402 Rohs Compliant: Yes |Kemet C0402C392J4JACAUTO",C4,,Not managed,,1,,,,,,,
+,,32.768 MHz,"Crystal, 32.768Khz, 6Pf, 3.2Mm X 1.5Mm Rohs Compliant: Yes |Abracon ABS07-LR-32.768KHZ-6-T",XT1,,Not managed,,1,Abracon,ABS07-LR-32.768KHZ-6-T,Volume Production,DigiKey,535-12942-1-ND,1.5215,1.5215
